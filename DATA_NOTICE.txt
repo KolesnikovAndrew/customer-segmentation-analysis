@@ -1,0 +1,1 @@
+All data and analytical results in this repository are synthetic and illustrative. The original company test-assignment workbook and its real results are intentionally excluded.
